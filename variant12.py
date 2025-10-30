@@ -92,9 +92,7 @@ def generate_quality_report(agent_name, ticket_type, tickets, priority_level, ag
     training_needed = needs_additional_training(service_weeks, tickets, efficiency)
 
     print("CUSTOMER SERVICE QUALITY MONITOR")
-    print("========================================")
     print(f"Quality Report for: {agent_name}")
-    print("----------------------------------------")
     print(f"Ticket Type: {ticket_type}")
     print(f"Tickets Resolved: {tickets}")
     print(f"Priority Level: {priority_level}")
